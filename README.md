@@ -143,9 +143,9 @@ docker rmi -f <image-name>
 Tool to define multi container apps in a single yaml (docker-compose.yml)
 
 ```bash
-docker-compose up --build
-docker-compose up --build -d
-docker-compose down
-docker-compose logs
-docker-compose <front-end>
+docker compose up --build
+docker compose up --build -d
+docker compose down
+docker compose logs
+docker compose logs <front-end>
 ```
